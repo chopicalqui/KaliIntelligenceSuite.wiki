@@ -1,6 +1,4 @@
-# Scoping an engagement
-
-## 1. Introduction
+# Introduction
 
 In penetration tests or bug bounty programs testing according to the scope can be challenging and time-consuming
 due to the sometimes complex relationships between the in-scope domain names and the in-scope IPv4/IPv6 addresses.
@@ -76,13 +74,13 @@ can be derived from them:
  whether they are in scope as well.
 
 
-## 2. Scope definitions in KIS
+# Scope definitions in KIS
 
 Scoping is an essential feature of KIS to address the previously mentioned scoping possibilities. Before diving into
 KIS' scoping mechanism, it is important to understand the collection types that are supported by KIS:
 
 
-### Types of KIS collectors
+## Types of KIS collectors
 
  - **Passive**: Passive collections do not directly interact with the targets but obtain the information from
  third-party sources like whois or [project Sonar](https://www.rapid7.com/research/project-sonar/). Per default,
@@ -96,7 +94,7 @@ KIS' scoping mechanism, it is important to understand the collection types that 
  active* collections on them.
 
 
-### Scope types
+## Scope types
 
 The following figure shows KIS' data and collection model and the blue rectangles document on which items, scopes can
 be defined using the script `kismanage`:
@@ -107,7 +105,7 @@ The following subsections document how the various scopes can be implemented in 
 dump as an example.
 
 
-#### A. IPv4/IPv6 networks and addresses
+### A. IPv4/IPv6 networks and addresses
 
 For IPv4/IPv6 networks (see full sets `1.a` and `1.b` in the above figure) the following scope types can be set:
 
@@ -234,7 +232,7 @@ Nevertheless, this scope type can be used to manually exclude second-level domai
 * **vhost**: Refer to subsection C for more information.
 
 
-#### B. Host names
+### B. Host names
 
 For host names (see full set `3` in the above figure), the same scope types as for IPv4/IPv6 networks (see above)
 exist. Their mode of operation is described below:
@@ -357,7 +355,7 @@ second-level domains at a later time.
 * **vhost**: Refer to subsection C for more information.
 
 
-#### C. Virtual hosts
+### C. Virtual hosts
 
 KIS supports scanning virtual hosts ([vhosts](https://httpd.apache.org/docs/2.4/vhosts/)) by using tools like Nikto or
 Burp Suite Professional (see argument `--vhost` of script `kiscollect`). For the successful execution, KIS
