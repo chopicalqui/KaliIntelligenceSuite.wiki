@@ -1,13 +1,11 @@
-# Installing KIS
-
 This wiki page provides information about possibilities to install KIS.
 
-### Installation via DockerHub (recommended)
+# Installation via DockerHub (recommended)
 The latest version of KIS is available at
 [Docker.com](https://hub.docker.com/r/chopicalqui/kali-intelligence-suite). Follow the installation and update
 instructions [there](https://hub.docker.com/r/chopicalqui/kali-intelligence-suite).
 
-### Manual installations (developers Only)
+# Manual installations (developers Only)
 
 Note that Kali Intelligence Suite (KIS) only runs on [Docker](https://hub.docker.com/r/chopicalqui/kali-intelligence-suite)
 or on official releases of Kali Linux. Before starting with the manual installation, clone the KIS repository to the
@@ -17,7 +15,7 @@ directory `/opt/kaliintelsuite`:
 sudo git clone https://github.com/chopicalqui/KaliIntelligenceSuite.git /opt/kaliintelsuite
 ```
 
-#### Build and run Docker
+## Build and run Docker
 
 In order to use KIS in a Docker environment, follow the following configuration steps:
 
@@ -74,7 +72,7 @@ In order to use KIS in a Docker environment, follow the following configuration 
     docker system prune
     ```
 
-#### Manual installation on Kali Linux
+## Manual installation on Kali Linux
 
 This setup requires an official
 [Kali Linux](https://www.kali.org/docs/introduction/download-official-kali-linux-images/) release with the following
