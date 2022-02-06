@@ -129,4 +129,24 @@ In order to manually install KIS, the following configuration steps must be exec
     ```
 
     Review the command's output; there should not be any red entries marked as `[missing]` or `[unsupported]`.
- 
+
+### Final note
+
+By using the manual installation, it is necessary to activate KIS' virtual environment for each newly created console
+before using KIS. We accomplish this by executing the following command:
+
+```bash
+. /opt/kaliintelsuite/.venv/bin/activate
+```
+
+If we do not do it, then KIS will greet us with an error messages like the following:
+
+```bash
+python3 kismanage.py database --setup-dbg
+Traceback (most recent call last):
+File "/opt/kaliintelsuite/kis/kismanage.py", line 36, in
+from database.utils import Engine
+File "/opt/kaliintelsuite/kis/database/utils.py", line 25, in
+import passgen
+ModuleNotFoundError: No module named 'passgen'
+```

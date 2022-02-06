@@ -260,7 +260,8 @@ docker exec -it kaliintelsuite bash
 (.venv) kis_shell> exit
 ```
 
-Finally, we might want to continue this collection/review process several times until we identify no new intelligence.
+Finally, we might want to continue this collection/review process several times until we identify no additional
+intelligence.
 
 
 ## Active intel gathering
@@ -307,7 +308,9 @@ docker exec -it kaliintelsuite kismanage hostname -w $ws --add $domains $hostnam
 ```
 
 Note: If we also want to incorporate second-level domains and their sub-domains into the penetration test, then we
-might want to start with the use case "Semi-passive hostname gathering" described above.
+might want to start with the use case
+[Semi-passive hostname gathering](https://github.com/chopicalqui/KaliIntelligenceSuite/wiki/KIS-Use-Cases#semi-passive-hostname-gathering)
+described above.
 
 
 ### Perform initial collection
@@ -386,7 +389,7 @@ mv /var/lib/docker/volumes/kaliintelsuite_kis_data/_data/aquatone .
 
 If we are working on Microsoft Windows, then we have to replace the above path by:
 ```bash
-\\\\wsl$\\docker-desktop-data\\version-pack-data\\community\\docker\\volumes\\kaliintelsuite_kis_data\\_data\\aquatone
+\\wsl$\docker-desktop-data\version-pack-data\community\docker\volumes\kaliintelsuite_kis_data\_data\aquatone
 ```
 
 ## Additional active intel collection
@@ -453,7 +456,7 @@ mv /var/lib/docker/volumes/kaliintelsuite_kis_data/_data/kis-scan-results.xlsx .
 
 If we are working on Microsoft Windows, then we have to replace the above path by:
 ```bash
-\\\\wsl$\\docker-desktop-data\\version-pack-data\\community\\docker\\volumes\\kaliintelsuite_kis_data\\_data\\scan1
+\\wsl$\docker-desktop-data\version-pack-data\community\docker\volumes\kaliintelsuite_kis_data\_data\scan1
 ```
 
 
@@ -531,7 +534,7 @@ mv /var/lib/docker/volumes/kaliintelsuite_kis_data/_data/certs .
 
 If we are working on Microsoft Windows, then we have to replace the above path by:
 ```bash
-\\\\wsl$\\docker-desktop-data\\version-pack-data\\community\\docker\\volumes\\kaliintelsuite_kis_data\\_data\\certs
+\\wsl$\docker-desktop-data\version-pack-data\community\docker\volumes\kaliintelsuite_kis_data\_data\certs
 ```
 
 
@@ -552,5 +555,5 @@ mv /var/lib/docker/volumes/kaliintelsuite_kis_data/_data/results .
 
 If we are working on Microsoft Windows, then we have to replace the above path by:
 ```bash
-\\\\wsl$\\docker-desktop-data\\version-pack-data\\community\\docker\\volumes\\kaliintelsuite_kis_data\\_data\\results
+\\wsl$\docker-desktop-data\version-pack-data\community\docker\volumes\kaliintelsuite_kis_data\_data\results
 ```
