@@ -34,16 +34,16 @@ model to the latest version by executing the following steps:
 the KIS Docker containers again:
 
    ```bash
-   # Stop all KIS containers
+   # stop all KIS containers
    docker stop kaliinteldb kaliintelsuite
 
-   # Remove all KIS containers
+   # remove all KIS containers
    docker container rm kaliinteldb kaliintelsuite
 
-   # Remove the KIS database volume
+   # remove the KIS database volume
    docker volume rm kaliintelsuite_db_data
 
-   # Start all KIS docker containers again
+   # start all KIS docker containers again
    docker-compose --file ~/.kis/docker-compose.yml run -d --name kaliintelsuite kaliintelsuite
    ```
 
@@ -82,16 +82,16 @@ restore the original state by executing the following steps:
 
 1. We delete the current PostgreSQL data volume:
    ```bash
-   # Stop all KIS containers
+   # stop all KIS containers
    docker stop kaliinteldb kaliintelsuite
 
-   # Remove all KIS containers
+   # remove all KIS containers
    docker container rm kaliinteldb kaliintelsuite
 
-   # Remove the KIS database volume
+   # remove the KIS database volume
    docker volume rm kaliintelsuite_db_data
 
-   # Start the KIS database again
+   # start the KIS database again
    docker-compose --file docker-compose.yml run -d --name kaliinteldb db
    ```
 
