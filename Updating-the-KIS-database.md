@@ -20,7 +20,7 @@ https://github.com/chopicalqui/KaliIntelligenceSuite/wiki/Updating-the-KIS-datab
 In this case, we have one of the following options:
 
 
-## Option 1 - Drop Docker PostgreSQL data volume
+# Option 1 - Drop Docker PostgreSQL data volume
 
 If we do not need the data in the KIS database anymore, then this is the easiest approach to update the database
 model to the latest version by executing the following steps:
