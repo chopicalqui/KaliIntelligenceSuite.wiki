@@ -33,6 +33,12 @@ docker exec -it kaliintelsuite kismanage database --drop
 cat $backup | docker exec -i kaliinteldb psql -U kis -d kis
 ```
 
+## Run SQL command in the KIS database
+
+```bash
+docker exec -i kaliinteldb psql -U kis -d kis -c "SELECT * FROM version;"
+```
+
 ## Empty the database for a new project
 
 ```bash
