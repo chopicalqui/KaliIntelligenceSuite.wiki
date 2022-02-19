@@ -97,7 +97,7 @@ KIS' scoping mechanism, it is important to understand the collection types that 
 ## Scope types
 
 The following figure shows KIS' data and collection model and the blue rectangles document on which items, scopes can
-be defined using the script `kismanage`:
+be defined using the script [kismanage](kismanage-Use-Cases):
 
 [[https://github.com/chopicalqui/KaliIntelligenceSuite/blob/main/images/data-collection-model-with-scope.png|alt=KIS' data and collection model]]
 
@@ -132,7 +132,7 @@ their IP addresses (see Point 1 in section Introduction).
   # add new IP addresses to workspace megacorpone.
   docker exec -it kaliintelsuite kismanage host -w megacorpone -a 66.70.207.180 51.222.169.208 51.222.169.214 51.222.169.215 51.222.39.63
 
-  # add HTTPS services to all previously added IP addresses (usually you would import nmap scan results)
+  # add HTTPS services to all previously added IP addresses (usually we would import nmap scan results)
   docker exec -it kaliintelsuite kismanage service -a -w megacorpone --tls --port 443 --protocol tcp --host 66.70.207.180 51.222.169.208 51.222.169.214 51.222.169.215 51.222.39.63
 
   # verify the correct calculation of the scope
@@ -184,7 +184,7 @@ given network.
   docker exec -i kaliinteldb psql -U kis -d kis -c "INSERT INTO host(workspace_id, address, is_up, creation_date) VALUES (1, '51.222.169.214', TRUE, NOW());"
   INSERT 0 1
 
-  # add an HTTPS service to all previously added IP addresses (usually you would import nmap scan results)
+  # add an HTTPS service to all previously added IP addresses (usually we would import nmap scan results)
   docker exec -it kaliintelsuite kismanage service -a -w megacorpone --tls --port 443 --protocol tcp --host 51.222.39.63 51.222.169.214 51.222.169.215
 
   # verify the correct calculation of the scope
@@ -327,7 +327,7 @@ added to the scope.
   /usr/bin/host syslog.megacorpone.com
   ```
 
-* **exclude**: Sets the given second-level domains (e.g., megacorpone.com) together with all sub-level domains 
+* **exclude**: Sets the given second-level domains (e.g., `megacorpone.com`) together with all sub-level domains 
 out of scope. As a result, KIS does not execute any active and active* collectors on these second-level domains.
   ```bash
   # following up on the previous example, we exclude the second-level domain megacorpone.com from the megacorpone scope
@@ -358,10 +358,11 @@ second-level domains at a later time.
 ### C. Virtual hosts
 
 KIS supports scanning virtual hosts ([vhosts](https://httpd.apache.org/docs/2.4/vhosts/)) by using tools like Nikto or
-Burp Suite Professional (see argument `--vhost` of script `kiscollect`). For the successful execution, KIS
+Burp Suite Professional (see argument `--vhost` of script [kiscollect](kiscollect-Use-Cases)). For the successful execution, KIS
 automatically calculate the vhosts' scopes based on the already defined scopes for IPv4/IPv6 networks and host names
 (see previous subsections). Only if the host name as well as the IPv4/IPv6 address, to which the host name resolves,
-is in scope, then also the vhost is in scope and `kiscollect` performs active and active* collections.
+is in scope, then also the vhost is in scope and [kiscollect](kiscollect-Use-Cases) performs active and active*
+collections.
 
 Nevertheless, beside the already mentioned scope types `all`, `strict`, and `exclude` for IPv4/IPv6 networks
 and host names, there is an additional scope type `vhost` for IPv4/IPv6 networks and host names, which has not been

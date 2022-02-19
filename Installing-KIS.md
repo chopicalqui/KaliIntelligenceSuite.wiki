@@ -1,11 +1,11 @@
 This wiki page provides information about possibilities to install KIS.
 
-# Installation via DockerHub (recommended)
+## Installation via DockerHub (recommended)
 The latest version of KIS is available at
 [Docker.com](https://hub.docker.com/r/chopicalqui/kali-intelligence-suite). Follow the installation and update
 instructions [there](https://hub.docker.com/r/chopicalqui/kali-intelligence-suite).
 
-# Manual installations (developers Only)
+## Manual installations (developers Only)
 
 Note that Kali Intelligence Suite (KIS) only runs on [Docker](https://hub.docker.com/r/chopicalqui/kali-intelligence-suite)
 or on official releases of Kali Linux. Before starting with the manual installation, clone the KIS repository to the
@@ -15,7 +15,7 @@ directory `/opt/kaliintelsuite`:
 sudo git clone https://github.com/chopicalqui/KaliIntelligenceSuite.git /opt/kaliintelsuite
 ```
 
-## Build and run Docker
+### Build and run Docker
 
 In order to use KIS in a Docker environment, follow the following configuration steps:
 
@@ -30,7 +30,7 @@ In order to use KIS in a Docker environment, follow the following configuration 
 
     This file is used by [docker-compose.yml](docker-compose.yml) to set the password for the PostgresSQL user.
 
- - **[optional]** Specify your API keys of Burp Suite Professional, censys.io, hunter.io, etc. in
+ - **[optional]** Specify our API keys of Burp Suite Professional, censys.io, hunter.io, etc. in
    the respective sections of the configuration file [api.config](kis/configs/api.config).
 
  - **[mandatory]** Navigate to the local KIS Git repository, pull/build the Docker images, and launch the Docker
@@ -72,7 +72,7 @@ In order to use KIS in a Docker environment, follow the following configuration 
     docker system prune
     ```
 
-## Manual installation on Kali Linux
+### Manual installation on Kali Linux
 
 This setup requires an official
 [Kali Linux](https://www.kali.org/docs/introduction/download-official-kali-linux-images/) release with the following
@@ -105,7 +105,7 @@ In order to manually install KIS, the following configuration steps must be exec
 
     Use argument `--setup-dbg` instead of `--setup` to review the setup OS commands first.
 
- - **[optional]** Specify your API keys of Burp Suite Professional, censys.io, hunter.io, etc. in
+ - **[optional]** Specify our API keys of Burp Suite Professional, censys.io, hunter.io, etc. in
    the respective sections of the configuration file [api.config](kis/configs/api.config).
 
  - **[optional]** Manually install Aquatone, Crobat, Kiterunner, and Slurp as they are not part of the Kali Linux
@@ -130,7 +130,7 @@ In order to manually install KIS, the following configuration steps must be exec
 
     Review the command's output; there should not be any red entries marked as `[missing]` or `[unsupported]`.
 
-### Final note
+#### Final note
 
 By using the manual installation, it is necessary to activate KIS' virtual environment for each newly created console
 before using KIS. We accomplish this by executing the following command:

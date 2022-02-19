@@ -1,5 +1,5 @@
 The following table shows the list of existing collectors that are supported by KIS. These collectors are executed by
-the script `kiscollect` to create and execute actual OS commands.
+the script [kiscollect](kiscollect-Use-Cases) to create and execute actual OS commands.
 
 The **Priority** column provides information about the order of execution; the lower the number, the earlier the
 respective OS commands are created and executed and subsequent collectors can profit from the already collected
@@ -7,7 +7,7 @@ information. Collectors with a priority of `-` are not automatically executed as
 or additional information (e.g., domain credentials) for execution.
 
 The **Name** column contains the name of the collector. These names can be added as commandline arguments to
-`kiscollect` (e.g. `--httpnikto`). The name also indicates, which underlying OS command is executed.
+[kiscollect](kiscollect-Use-Cases) (e.g. `--httpnikto`). The name also indicates, which underlying OS command is executed.
 
 Column **Level** specifies whether the collector is operating on:
   - services: Scans services by using IPv4/IPv6 addresses and UDP/TCP port numbers
@@ -20,7 +20,7 @@ Column **Level** specifies whether the collector is operating on:
 
 Column **Type** specifies whether the collector actively approaches the target (`active`) or obtains the information 
 from third-party sources (`passive` and `active*`). For more information about the different collector types refer to
-[Types of KIS collectors](https://github.com/chopicalqui/KaliIntelligenceSuite/wiki/Scoping-in-KIS#types-of-kis-collectors)
+[Types of KIS collectors](Scoping-in-KIS#types-of-kis-collectors)
 
 The **IP Support** column specifies the IP versions, which are supported by the underlying Kali tool (e.g., Gobuster).
 Kali uses this information to decide which operating system commands can be created and successfully executed. This

@@ -10,7 +10,7 @@ parse their outputs. As a result, updating KIS during an engagement might lead t
 executed commands are executed again or the outputs of already collected data cannot be re-analyzed anymore
 due to the updated output parser.
 
-Therefore, the following activities should be performed before updating the Docker image to ensure
+Therefore, the following activities should be performed before [updating the Docker image](Updating-KIS) to ensure
 that the current state can be restored:
 
 1. We create a backup of our current KIS database by executing the following commands. Note that we have to set

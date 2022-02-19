@@ -5,7 +5,7 @@ currently deployed database model anymore. After updating the KIS Docker contain
 detects such incompatibility and tries to automatically patch the currently deployed database to the latest version.
 Nevertheless, if automatic patching of the database fails, then KIS outputs a message like the following:
 
-```bash
+```
 kismanage -l                                                 
 the currently deployed database model is outdated and must be updated to the latest available version. do you want to
 update to the current database model now? (yes/no): yes
