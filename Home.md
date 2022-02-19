@@ -1,4 +1,4 @@
-Welcome to the Kali Intelligence Suite (KIS).
+Welcome to Kali Intelligence Suite (KIS).
 
 On this wiki, we'll find the following:
 
