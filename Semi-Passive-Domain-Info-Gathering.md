@@ -8,8 +8,7 @@ Before we start:
 2. We specify a workspace `$ws` (e.g., `ws=osint`)
 3. We specify the list of public second-level domains `$domains` as well as their sub-level domains `$hostnames` to be
 investigated (e.g., `domains=megacorpone.com` and `hostnames=www.megacorpone.com`). Refer to the wiki page
-[Scoping in KIS](Scoping-in-KIS#b-host-names) for more
-information.
+[Scoping in KIS](Scoping-in-KIS#b-host-names) for more information.
 
 ```bash
 # initialize new database

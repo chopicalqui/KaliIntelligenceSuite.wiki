@@ -49,7 +49,7 @@ the KIS Docker containers again:
 
 3. Finally, we initialize and verify the KIS database:
 
-   ```bash
+   ```
    docker exec -it kaliintelsuite kismanage database --init
    docker exec -it kaliintelsuite kismanage database --version
    Deployed database version:     v0.3.0
@@ -61,7 +61,7 @@ the KIS Docker containers again:
 The output of `kismanage -l` above shows the list and order in which KIS tried to patch the current database. We can
 try applying this patches manually by executing the following command:
 
-```bash
+```
 cat $patch_file1 | docker exec -i kaliinteldb psql -U kis -d kis
 ```
 

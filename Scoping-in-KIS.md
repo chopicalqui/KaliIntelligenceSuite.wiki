@@ -83,7 +83,7 @@ KIS' scoping mechanism, it is important to understand the collection types that 
 ## Types of KIS collectors
 
  - **Passive**: Passive collections do not directly interact with the targets but obtain the information from
- third-party sources like whois or [project Sonar](https://www.rapid7.com/research/project-sonar/). Per default,
+ third-party sources like whois or [Project Sonar](https://www.rapid7.com/research/project-sonar/). Per default,
  KIS automatically executes these collections on any in- and out-of-scope item and, therefore, no scoping is required.
  - **Active**: Active collections directly interact with the targets by for example actively scanning them. Thus, in
  contrast to passive collections, these type of collection requires permission from the target's owner and, therefore,

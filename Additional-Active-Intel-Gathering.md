@@ -1,4 +1,4 @@
-In addition to the [Semi-Passive-Domain-Info-Gathering](Semi-Passive-Domain-Info-Gathering) and the
+In addition to the [Semi-Passive Domain Info Gathering](Semi-Passive-Domain-Info-Gathering) and the
 [Full Active Intel Gathering](Full-Active-Intel-Gathering) use cases, the following commands can be executed on
 in-scope domains and IP addresses:
 
