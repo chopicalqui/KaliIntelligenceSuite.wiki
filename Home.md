@@ -8,4 +8,4 @@ Welcome to the Kali Intelligence Suite (KIS).
 * Overview
   * [Scoping in KIS](Scoping-in-KIS)
   * [List of Collectors](KIS-Collectors)
-  * [Use Cases](KIS-Use-Cases.md)
+  * [Use Cases](KIS-Use-Cases)
