@@ -25,7 +25,7 @@ mv /var/lib/docker/volumes/kaliintelsuite_kis_data/_data/kis-scan-results.xlsx .
 
 If we are working on Microsoft Windows, then we have to replace the above path by:
 ```bash
-\\wsl$\docker-desktop-data\version-pack-data\community\docker\volumes\kaliintelsuite_kis_data\_data\scan1
+\\wsl$\docker-desktop-data\version-pack-data\community\docker\volumes\docker_kis_data\_data\
 ```
 
 
@@ -104,7 +104,7 @@ mv /var/lib/docker/volumes/kaliintelsuite_kis_data/_data/certs .
 
 If we are working on Microsoft Windows, then we have to replace the above path by:
 ```bash
-\\wsl$\docker-desktop-data\version-pack-data\community\docker\volumes\kaliintelsuite_kis_data\_data\certs
+\\wsl$\docker-desktop-data\version-pack-data\community\docker\volumes\docker_kis_data\_data\certs
 ```
 
 
@@ -125,5 +125,5 @@ mv /var/lib/docker/volumes/kaliintelsuite_kis_data/_data/results .
 
 If we are working on Microsoft Windows, then we have to replace the above path by:
 ```bash
-\\wsl$\docker-desktop-data\version-pack-data\community\docker\volumes\kaliintelsuite_kis_data\_data\results
+\\wsl$\docker-desktop-data\version-pack-data\community\docker\volumes\docker_kis_data\_data\results
 ```

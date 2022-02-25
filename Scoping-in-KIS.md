@@ -26,15 +26,15 @@ intranet.megacorpone.com. 300	IN	A	192.168.10.11
 mail.megacorpone.com.	300	IN	A	51.222.169.212
 mail2.megacorpone.com.	300	IN	A	51.222.169.213
 router.megacorpone.com.	300	IN	A	51.222.169.214
+siem.megacorpone.com.	300	IN	A	51.222.169.215
+snmp.megacorpone.com.	300	IN	A	51.222.169.216
+syslog.megacorpone.com.	300	IN	A	51.222.169.217
+support.megacorpone.com. 300	IN	A	51.222.169.218
+test.megacorpone.com.	300	IN	A	51.222.169.219
+vpn.megacorpone.com.	300	IN	A	51.222.169.220
 ns1.megacorpone.com.	300	IN	A	51.79.37.18
 ns2.megacorpone.com.	300	IN	A	51.222.39.63
 ns3.megacorpone.com.	300	IN	A	66.70.207.180
-siem.megacorpone.com.	300	IN	A	51.222.169.215
-snmp.megacorpone.com.	300	IN	A	51.222.169.216
-support.megacorpone.com. 300	IN	A	51.222.169.218
-syslog.megacorpone.com.	300	IN	A	51.222.169.217
-test.megacorpone.com.	300	IN	A	51.222.169.219
-vpn.megacorpone.com.	300	IN	A	51.222.169.220
 www.megacorpone.com.	300	IN	A	149.56.244.87
 www2.megacorpone.com.	300	IN	A	149.56.244.87
 [...]
