@@ -73,8 +73,8 @@ The column **User** specifies the user with which the respective operating syste
 | 510      | whoishost                 | host            | Passive  | IPv4, IPv6 | 30      | nobody |
 | 512      | whoisnetwork              | network         | Passive  | IPv4, IPv6 | 30      | nobody |
 | 515      | reversewhois              | company         | Active*  | -          | -       | nobody |
-| 520      | shodanhost                | host            | Active*  | IPv4, IPv6 | -       | nobody |
-| 521      | shodannetwork             | network         | Active*  | IPv4, IPv6 | -       | nobody |
+| 520      | shodannetwork             | network         | Active*  | IPv4, IPv6 | -       | nobody |
+| 521      | shodanhost                | host            | Active*  | IPv4, IPv6 | -       | nobody |
 | 530      | censyshost                | host            | Active*  | IPv4       | -       | kali   |
 | 540      | crtshcompany              | company         | Active*  | -          | -       | nobody |
 | 550      | dnscrobatreversenetwork   | network         | Active*  | IPv4, IPv6 | -       | nobody |
