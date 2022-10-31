@@ -144,6 +144,7 @@ The column **User** specifies the user with which the respective operating syste
 | 41315    | sslyze                    | service, vhost  | Active   | IPv4       | -       | nobody |
 | 41320    | sslscan                   | service, vhost  | Active   | IPv4, IPv6 | -       | nobody |
 | 41330    | certopenssl               | service, vhost  | Active   | IPv4, IPv6 | 120     | nobody |
+| 51050    | httpnuclei                | service, vhost  | Active   | IPv4, IPv6 | -       | kali   |
 | 51100    | httpgobuster              | service, vhost  | Active   | IPv4, IPv6 | -       | nobody |
 | 51110    | httpgobustersmart         | service, vhost  | Active   | IPv4, IPv6 | -       | nobody |
 | 51150    | httpkiterunner            | service, vhost  | Active   | Ipv4       | -       | kali   |
